@@ -1,10 +1,10 @@
 {
     "name": "@hedgehoglab/storybook-theme",
-    "version": "10.0.0",
+    "version": "11.0.0",
     "main": "src/index.js",
     "license": "MIT",
     "peerDependencies": {
-        "storybook": "^10.4.0"
+        "storybook": "^11.0.0"
     },
     "repository": {
         "url": "https://github.com/hedgehoglab-engineering/storybook-theme"

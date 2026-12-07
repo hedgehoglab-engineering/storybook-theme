@@ -1,5 +1,5 @@
-import { create, color, typography } from 'storybook/theming';
 import { addons } from 'storybook/manager-api';
+import { color, create, typography } from 'storybook/theming/emotion';
 import brandImage from './logo.svg';
 
 const theme = create({
